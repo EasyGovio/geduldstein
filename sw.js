@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pacdi-20261128-194824';
+const CACHE_NAME = 'pacdi-20261129-065020';
 const ASSETS = ['./'];
 self.addEventListener('install', e => {
   self.skipWaiting();
